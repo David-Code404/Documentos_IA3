@@ -1,0 +1,7 @@
+Resumen corto
+Presentación	Enfoque principal	¿Software?
+1. Marzo	Idea y propuesta del proyecto	❌
+2. Marzo–Abril	Avance y defensa parcial	⚠️ Tal vez
+3. Abril–Mayo	Correcciones y progreso técnico	⚠️ Parcial
+4. 18 de mayo	Avance del software	✅ Sí
+5. Junio	Proyecto final y defensa	✅ Sí
